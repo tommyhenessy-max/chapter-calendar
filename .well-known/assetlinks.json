@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.tommyhenessy_max.twa",
+      "sha256_cert_fingerprints": [
+        "C1:E1:A4:8F:4C:F1:7C:12:AE:B9:88:FA:AB:82:BE:C9:DA:8F:45:55:5D:CE:E4:C2:62:EF:9D:A7:93:AA:68:CD"
+      ]
+    }
+  }
+]
