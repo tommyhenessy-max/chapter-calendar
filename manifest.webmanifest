@@ -1,11 +1,12 @@
 {
   "name": "تقویم مرور",
   "short_name": "تقویم مرور",
+"description": "تقویم مرور برای برنامه‌ریزی و مرور درس‌ها",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "fullscreen",
+  "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffe3ef",
   "theme_color": "#ff6fa8",
